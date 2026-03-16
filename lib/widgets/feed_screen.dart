@@ -75,7 +75,7 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
             padding: const EdgeInsets.only(right: 8.0),
             child: IconButton(
               icon: Transform.rotate(
-                angle: -0.5,
+                angle: 0.5,
                 child: const Icon(CupertinoIcons.paperplane,
                     color: Colors.black, size: 28),
               ),
@@ -280,8 +280,6 @@ class _FeedScreenState extends ConsumerState<FeedScreen> {
                     height: screenWidth,
                     color: Colors.white,
                   ),
-
-                  /// CAPTION
                   Padding(
                     padding: EdgeInsets.all(screenWidth * 0.02),
                     child: Container(
